@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/page_common_padding_lr"
+        android:paddingTop="@dimen/page_common_padding_t"
+        android:paddingRight="@dimen/page_common_padding_lr"
+        android:paddingBottom="@dimen/page_common_padding_b">
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_collect_perception_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_collect_perception_data_summary"
+            app:titleText="collectPerceptionData" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_battery_cycle_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_battery_cycle_count_summary"
+            app:titleText="getBatteryCycleCount" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_battery_design_capacity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_battery_design_capacity_summary"
+            app:titleText="getBatteryDesignCapacity" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_battery_current_max_capacity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_battery_current_max_capacity_summary"
+            app:titleText="getBatteryCurrentMaxCapacity" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_battery_health_percent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_battery_health_percent_summary"
+            app:titleText="getBatteryHealthPercent" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_battery_health_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_battery_health_status_summary"
+            app:titleText="getBatteryHealthStatus" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_small_battery_voltage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_small_battery_voltage_summary"
+            app:titleText="getSmallBatteryVoltage" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_print_distance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_get_print_distance_summary"
+            app:titleText="getPrintDistance" />
+
+        <TextView
+            android:id="@+id/text_perceptioninfo_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"
+            android:text="@string/text_perceptioninfo_result_hint"
+            android:textSize="14sp"
+            android:background="@android:color/white"
+            android:minHeight="200dp" />
+
+    </LinearLayout>
+</ScrollView>
+

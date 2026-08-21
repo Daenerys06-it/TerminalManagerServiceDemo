@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="page_common_padding_lr">40dp</dimen>
+    <dimen name="page_common_padding_b">30dp</dimen>
+    <dimen name="page_common_padding_t">15dp</dimen>
+</resources>

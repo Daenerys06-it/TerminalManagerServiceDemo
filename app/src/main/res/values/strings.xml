@@ -1,0 +1,232 @@
+<resources>
+    <string name="app_name">TerminalManagerServiceDemo</string>
+
+    <string name="warter_mark">Kozen Dev Kit (%s)</string>
+
+    <string name="title_certification">Certification</string>
+    <string name="title_certification_sub">Certification demo</string>
+    <string name="title_device">Device</string>
+    <string name="title_device_sub">Device demo</string>
+    <string name="title_deviceinfo">Device Info</string>
+    <string name="title_deviceinfo_sub">Device Info demo</string>
+    <string name="title_location">Location</string>
+    <string name="title_location_sub">Location demo</string>
+    <string name="title_network">Network</string>
+    <string name="title_network_sub">Network demo</string>
+    <string name="title_resource">Resource</string>
+    <string name="title_resource_sub">Resource demo</string>
+    <string name="title_perceptioninfo">Perception Info</string>
+    <string name="title_perceptioninfo_sub">Perception Info demo</string>
+    
+    <!-- Perception Info API Buttons -->
+    <string name="btn_collect_perception_data_summary">Collect Perception Data (Hex)</string>
+    <string name="btn_get_battery_cycle_count_summary">Get Battery Cycle Count List</string>
+    <string name="btn_get_battery_design_capacity_summary">Get Battery Design Capacity List</string>
+    <string name="btn_get_battery_current_max_capacity_summary">Get Battery Current Max Capacity List</string>
+    <string name="btn_get_battery_health_percent_summary">Get Battery Health Percent List</string>
+    <string name="btn_get_battery_health_status_summary">Get Battery Health Status List</string>
+    <string name="btn_get_small_battery_voltage_summary">Get Small Battery Voltage List</string>
+    <string name="btn_get_print_distance_summary">Get Print Distance List</string>
+    <string name="text_perceptioninfo_result_hint">Click the buttons above to test the API</string>
+
+    <!-- Button Titles -->
+    <string name="btn_text_title_set_time">Set Time</string>
+    <string name="btn_text_title_get_time">Get Time</string>
+    <string name="btn_text_title_set_time_zone">Set Time Zone</string>
+    <string name="btn_text_title_get_time_zone">Get Time Zone</string>
+    <string name="btn_text_title_auto_reboot">Scheduled Reboot</string>
+    <string name="btn_text_title_cancel_auto_reboot">Cancel Scheduled Reboot</string>
+    <string name="btn_text_title_reboot">Reboot</string>
+    <string name="btn_text_title_shut_down">Shut Down</string>
+    <string name="btn_text_title_install_app">Install App</string>
+    <string name="btn_text_title_install_app_with_callback">Install App(with callback)</string>
+    <string name="btn_text_title_uninstall_app">Uninstall App</string>
+    <string name="btn_text_title_update_customres">Update Resource Pack</string>
+    <string name="btn_text_title_update_ota">Update System/MCU</string>
+    <string name="btn_text_title_add_apn">Add APN</string>
+    <string name="btn_text_title_add_apn2">Add APN2</string>
+    <string name="btn_text_title_enable_apn">Enable APN</string>
+    <string name="btn_text_title_enable_apn2">Enable APN2</string>
+    <string name="btn_text_title_disable_apn">Disable APN</string>
+
+    <!-- Location & Settings -->
+    <string name="battery_saving">Battery Saving Mode</string>
+    <string name="device_sensors">Device Only Mode</string>
+    <string name="hight_accuracy">High Accuracy Mode</string>
+    <string name="interval">Location Interval (ms)</string>
+    <string name="httpTimeout">Network Timeout (ms)</string>
+    <string name="needAddress">Reverse Geocoding</string>
+    <string name="defaultInteval">5000</string>
+    <string name="defaultHttpTimeout">30000</string>
+    <string name="gpsFirst">GPS Priority</string>
+    <string name="beidouFirst">Beidou Priority</string>
+    <string name="geoLanguage">Geocoding Language:</string>
+    <string name="signalFirst">Signal Preference:</string>
+    <string name="startLocation">Start Location</string>
+    <string name="stopLocation">Stop Location</string>
+    <string name="fenceRadius">Geofence Radius (meters)</string>
+    <string name="addFence">Add Geofence</string>
+    <string name="removeFence">Remove Geofence</string>
+    <string name="tv_update_cert">Update Cert</string>
+    <string name="tv_del_cert">Delete Cert</string>
+    <string name="tv_show_cert">Show Cert</string>
+
+    <!-- App Management -->
+    <string name="text_installed_application_list">Installed Applications:</string>
+    <string name="btn_text_uninstall">Uninstall</string>
+
+    <!-- Location Status -->
+    <string name="text_location_failed">Location failed</string>
+    <string name="text_enter_fence">Entered geofence</string>
+    <string name="text_leave_fence">Exited geofence</string>
+    <string name="text_add_fence_success">Geofence added successfully</string>
+    <string name="text_add_fence_failed">Failed to add geofence</string>
+    <string name="text_fence_result_notification">Geofence Result Notification</string>
+    <string name="text_detail_info">Details</string>
+
+    <!-- Common Terms -->
+    <string name="text_open">Open</string>
+    <string name="text_key_not_exist">Key does not exist. Please enter a valid key</string>
+    <string name="text_use_specified_key_open">Open with specified key</string>
+    <string name="text_single_positioning">Single Positioning</string>
+    <string name="text_register_location_callback">Register Location Listener</string>
+    <string name="text_positioning_success">Location successful</string>
+    <string name="text_positioning_type">Location Type</string>
+    <string name="text_longitude">Longitude</string>
+    <string name="text_latitude">Latitude</string>
+    <string name="text_accuracy">Accuracy</string>
+    <string name="text_provider">Provider</string>
+    <string name="text_speed">Speed</string>
+    <string name="text_meter_second">m/s</string>
+    <string name="text_millisecond">ms</string>
+    <string name="text_available_satellite">Available satellites (GPS only)</string>
+    <string name="text_country">Country</string>
+    <string name="text_province">Province</string>
+    <string name="text_city">City</string>
+    <string name="text_city_code">City Code</string>
+    <string name="text_district">District</string>
+    <string name="text_ad_code">Area Code</string>
+    <string name="text_address">Address</string>
+    <string name="text_is_wifi_enable">WiFi enabled</string>
+    <string name="text_gps_status">GPS Status</string>
+    <string name="text_network_type">Network Type</string>
+    <string name="text_network_positioning">Network positioning time</string>
+    <string name="text_trust_level">Location Confidence</string>
+    <string name="text_gps_accuracy_status">GPS signal strength (GPS only)</string>
+    <string name="text_amap_error_code">AMap Error Code</string>
+    <string name="text_device_manager_error_code">Device SDK Error</string>
+    <string name="text_error_detail">Error Details</string>
+    <string name="text_remove_location_listener">Remove Location Listener</string>
+    <string name="text_register_fence_result_listener">Register Geofence Result Listener</string>
+    <string name="text_add_fence_notification">Add Geofence Notification</string>
+    <string name="text_add_fence_location_result_failed">Failed to create geofence result broadcast</string>
+    <string name="text_config_location_parameter">Configure Location Parameters:</string>
+    <string name="text_set_location_parameter">Set Location Parameters</string>
+    <string name="text_config_fence_parameter">Configure Geofence Parameters:</string>
+
+    <!-- Device Management -->
+    <string name="text_disable_apk">Disable APK</string>
+    <string name="text_remove_disable_apk">Enable APK</string>
+    <string name="text_apk_disable_state">APK Disabled State</string>
+    <string name="text_disable">Disabled</string>
+    <string name="text_not_disable">Not Disabled</string>
+    <string name="text_disable_app_list">Disabled APK List</string>
+    <string name="text_destory">Destroy</string>
+    <string name="text_device_manager_not_init">Device service not connected. Please initialize first.</string>
+    <string name="text_parameter_invalid">Invalid parameter</string>
+    <string name="text_location_not_open">Location module not initialized</string>
+    <string name="text_location_processing_tips">Location in progress. Stop location before restarting.</string>
+
+    <!-- Errors -->
+    <string name="text_unknown_error">Unknown error</string>
+    <string name="text_missing_location_permission">Location permission missing</string>
+
+    <!-- Actions -->
+    <string name="text_sure">OK</string>
+    <string name="text_cancel">Cancel</string>
+    <string name="text_upgrade_success">Upgrade successful</string>
+    <string name="text_upgrade_failed">Upgrade failed</string>
+
+    <!-- UI Texts -->
+    <string name="text_file_select_tips">Select .zip or .bin file</string>
+    <string name="text_clear_data">Clear Data</string>
+    <string name="text_notification_broadcast_action">Notification Broadcast Action</string>
+    <string name="text_apk_package_name">APK Package:</string>
+    <string name="text_apk_package">Package Name</string>
+    <string name="text_state">Status</string>
+    <string name="text_get_disable_apk_list">Get Disabled List</string>
+    <string name="text_interface_test">API Test</string>
+    <string name="text_location_demo">Location Demo</string>
+    <string name="text_fence_demo">Geofence Demo</string>
+    <string name="text_main_point_select">Center Point:</string>
+    <string name="text_custom">Custom</string>
+    <string name="text_us">USA (500,xctest)</string>
+    <string name="text_main_point_longitude">Center Longitude</string>
+    <string name="text_main_point_latitude">Center Latitude</string>
+    <string name="text_custom_id">Custom ID</string>
+    <string name="text_default">Default</string>
+    <string name="text_chinese">Chinese</string>
+    <string name="text_english">English</string>
+    <string name="txt_select_loc_type">LOCATE-MODE:</string>
+    <string name="txt_loc_def">Default(BaiDu)</string>
+    <string name="txt_loc_gaode">GaoDe</string>
+    <string name="txt_loc_baidu">BaiDu</string>
+
+    <string name="text_year">year</string>
+    <string name="text_month">month</string>
+    <string name="text_day">day</string>
+    <string name="text_select_timezone">Select TimeZone</string>
+    <string name="text_please_select_timezone">Please Select TimeZone</string>
+    <string name="text_add_apn_succ">add APN success!</string>
+    <string name="text_add_apn_fail">add APN failed!</string>
+    <string name="text_enable_apn_succ">enable APN success!</string>
+    <string name="text_enable_apn_fail">enable APN failed!</string>
+    <string name="text_disable_apn_succ">disable APN success!</string>
+    <string name="text_disable_apn_fail">disable APN failed!</string>
+    
+    <!-- Permission Management -->
+    <string name="text_permissions_granted">Permissions granted</string>
+    <string name="text_permissions_denied">Following permissions denied, functionality may not work properly: %s</string>
+    <string name="text_super_permission_certification">SUPER_PERMISSIONS_CERTIFICATION</string>
+    <string name="text_super_permission_device">SUPER_PERMISSIONS_DEVICE</string>
+    <string name="text_super_permission_deviceinfo">SUPER_PERMISSIONS_DEVICEINFO</string>
+    <string name="text_super_permission_location">SUPER_PERMISSIONS_LOCATION</string>
+    <string name="text_super_permission_network">SUPER_PERMISSIONS_NETWORK</string>
+    <string name="text_super_permission_resource">SUPER_PERMISSIONS_RESOURCE</string>
+
+
+    <string name="btn_text_title_open_silent_install" >Open silent install</string>
+    <string name="btn_text_title_close_silent_install" >Close silent install</string>
+    <string name="btn_text_title_open_force_permission" >Open force permission</string>
+    <string name="btn_text_title_close_force_permission" >Close force permission</string>
+    <string name="btn_text_title_update_customres_with_callback">Update Resource(with callback)</string>
+    <string name="btn_text_title_update_ota_with_callback">Update System/MCU(with callback)</string>
+
+    <string name="btn_text_title_set_screen_timeout">Set screen timeout</string>
+    <string name="text_select_screen_timeout">Select ScreenTime</string>
+    <string name="text_please_select_screen_timeout">Please Select ScreenTime</string>
+
+    <string name="btn_text_title_sleep">Sleep</string>
+
+    <string name="text_nfc_wakeup">NFC to wakeup</string>
+    <string name="text_ic_wakeup">IC to wakeup</string>
+    <string name="text_tap_or_insert_card_wakeup">Tap or insert card to wakeup</string>
+    <string name="text_screen_tap_wakeup">Screen Double-tap to wakeup</string>
+
+    <string name="ota_notify_channel_name">System/MCU upgrade</string>
+    <string name="ota_notify_channel_desc">Notifications for system/MCU upgrade</string>
+    <string name="ota_notify_title_progress">System updating</string>
+    <string name="ota_notify_title_result">System update finished</string>
+    <string name="demo_perm_post_notifications">Post notifications</string>
+    <string name="demo_perm_read_phone_state">Read phone state</string>
+    <string name="demo_perm_read_external_storage">Read external storage</string>
+    <string name="demo_notification_permission_hint">Notifications are off or not allowed; OTA progress may not appear in the status bar. Allow notification permission in Settings or grant it when the app starts.</string>
+    <string name="demo_ota_start_failed">OTA start failed (code: %d)</string>
+    <string name="demo_ota_mcu_success">Upgrade successful</string>
+    <string name="demo_ota_system_success_with_reboot">Update System successful! Pls reboot device to apply!</string>
+    <string name="demo_ota_mcu_foreground_title">MCU upgrade</string>
+    <string name="demo_ota_mcu_foreground_text">Upgrading, please wait…</string>
+    <string name="demo_ota_toast_system_started">System OTA started. Check the notification for progress.</string>
+    <string name="demo_ota_toast_mcu_started">MCU upgrade started. Check the notification for status.</string>
+
+</resources>

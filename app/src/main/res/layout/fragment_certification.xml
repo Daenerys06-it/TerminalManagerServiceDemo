@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/page_common_padding_lr"
+    android:paddingTop="@dimen/page_common_padding_t"
+    android:paddingRight="@dimen/page_common_padding_lr"
+    android:paddingBottom="@dimen/page_common_padding_b">
+
+    <com.terminalmanager.sdk.demo.base.TwoLinePreference
+        android:id="@+id/update_cert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:summaryText="@string/tv_update_cert"
+        app:titleText="@string/tv_update_cert" />
+
+    <com.terminalmanager.sdk.demo.base.TwoLinePreference
+        android:id="@+id/delete_cert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:summaryText="@string/tv_del_cert"
+        app:titleText="@string/tv_del_cert" />
+
+    <com.terminalmanager.sdk.demo.base.TwoLinePreference
+        android:id="@+id/show_cert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:summaryText="@string/tv_show_cert"
+        app:titleText="@string/tv_show_cert" />
+</LinearLayout>

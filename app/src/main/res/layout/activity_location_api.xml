@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed">
+
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#e2e2e2"
+        android:fadeScrollbars="false"
+        android:lineHeight="20dp"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp"
+        android:paddingBottom="30dp"
+        android:scrollbars="vertical"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@id/layout_btn"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:id="@+id/layout_btn"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:paddingLeft="20dp"
+        android:paddingTop="10dp"
+        android:paddingRight="20dp"
+        android:paddingBottom="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_result">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btn_clear_data"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/text_clear_data"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <LinearLayout
+                android:id="@+id/layout_loc_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@+id/btn_clear_data">
+
+                <TextView
+                    android:id="@+id/tv_loc_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/txt_select_loc_type" />
+
+                <RadioGroup
+                    android:id="@+id/rg_group"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_def"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="@string/txt_loc_def" />
+
+                    <RadioButton
+                        android:id="@+id/rb_gaode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/txt_loc_gaode" />
+
+                    <RadioButton
+                        android:id="@+id/rb_baidu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/txt_loc_baidu" />
+                </RadioGroup>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_open"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/text_open"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@+id/btn_close"
+                app:layout_constraintTop_toBottomOf="@+id/layout_loc_type" />
+
+            <Button
+                android:id="@+id/btn_close"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="@string/text_destory"
+                app:layout_constraintLeft_toRightOf="@+id/btn_open"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/layout_loc_type" />
+
+            <RelativeLayout
+                android:id="@+id/layout_open_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@+id/btn_open">
+
+                <EditText
+                    android:id="@+id/et_open_key"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:layout_toLeftOf="@+id/btn_open_key"
+                    android:hint="Api key" />
+
+                <Button
+                    android:id="@+id/btn_open_key"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="@string/text_use_specified_key_open" />
+            </RelativeLayout>
+
+            <Button
+                android:id="@+id/btn_registerLocationListener"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="@string/text_register_location_callback"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@+id/btn_unregisterLocationListener"
+                app:layout_constraintTop_toBottomOf="@+id/layout_open_key" />
+
+            <Button
+                android:id="@+id/btn_unregisterLocationListener"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="30dp"
+                android:text="@string/text_remove_location_listener"
+                app:layout_constraintLeft_toRightOf="@+id/btn_registerLocationListener"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/layout_open_key" />
+
+            <TextView
+                android:id="@+id/tv_location_option"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/text_config_location_parameter"
+                app:layout_constraintTop_toBottomOf="@id/btn_registerLocationListener" />
+
+            <LinearLayout
+                android:id="@+id/layout_loc_option"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@id/tv_location_option">
+
+                <include
+                    android:id="@+id/plugin_loc_option"
+                    layout="@layout/plugin_location_option" />
+
+                <Button
+                    android:id="@+id/btn_loc_option"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_set_location_parameter" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_once_loc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/text_single_positioning"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/btn_stop_loc"
+                app:layout_constraintTop_toBottomOf="@+id/layout_loc_option" />
+
+            <Button
+                android:id="@+id/btn_stop_loc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="@string/stopLocation"
+                app:layout_constraintLeft_toRightOf="@+id/btn_once_loc"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/layout_loc_option" />
+
+            <Button
+                android:id="@+id/btn_geo_create_lis"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="@string/text_register_fence_result_listener"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btn_once_loc" />
+
+            <TextView
+                android:id="@+id/tv_geo_option"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/text_config_fence_parameter"
+                app:layout_constraintTop_toBottomOf="@+id/btn_geo_create_lis" />
+
+            <LinearLayout
+                android:id="@+id/layout_geo_option"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@id/tv_geo_option">
+
+                <include
+                    android:id="@+id/plugin_geo_option"
+                    layout="@layout/plugin_geo_option" />
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/layout_action"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@+id/layout_geo_option">
+
+                <EditText
+                    android:id="@+id/et_action"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:layout_toLeftOf="@+id/btn_add_action"
+                    android:hint="@string/text_notification_broadcast_action" />
+
+                <Button
+                    android:id="@+id/btn_add_action"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="@string/text_add_fence_notification" />
+            </RelativeLayout>
+
+            <Button
+                android:id="@+id/btn_add_geo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/addFence"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@+id/btn_remove_geo"
+                app:layout_constraintTop_toBottomOf="@+id/layout_action" />
+
+            <Button
+                android:id="@+id/btn_remove_geo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="@string/removeFence"
+                app:layout_constraintLeft_toRightOf="@+id/btn_add_geo"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/layout_action" />
+
+            <LinearLayout
+                android:id="@+id/layout_apk"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:orientation="horizontal"
+                app:layout_constraintTop_toBottomOf="@+id/btn_add_geo">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_apk_package_name" />
+
+                <EditText
+                    android:id="@+id/et_apk_pkg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:hint="@string/text_apk_package" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_block_apk"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/text_disable_apk"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@+id/btn_remove_apk"
+                app:layout_constraintTop_toBottomOf="@+id/layout_apk" />
+
+            <Button
+                android:id="@+id/btn_remove_apk"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="@string/text_remove_disable_apk"
+                app:layout_constraintLeft_toRightOf="@+id/btn_block_apk"
+                app:layout_constraintRight_toLeftOf="@+id/btn_is_block"
+                app:layout_constraintTop_toBottomOf="@+id/layout_apk" />
+
+            <Button
+                android:id="@+id/btn_is_block"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="@string/text_state"
+                app:layout_constraintLeft_toRightOf="@+id/btn_remove_apk"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/layout_apk" />
+
+            <Button
+                android:id="@+id/btn_block_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="30dp"
+                android:text="@string/text_get_disable_apk_list"
+                app:layout_constraintTop_toBottomOf="@+id/btn_block_apk" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

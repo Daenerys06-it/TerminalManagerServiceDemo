@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="TwoLineSettingPreference">
+        <attr name="titleText" format="string" />
+        <attr name="summaryText" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="KozenWatermark">
+        <attr name="text" format="string" />
+        <attr name="textSize" format="dimension" />
+        <attr name="bandWidth" format="dimension" />
+    </declare-styleable>
+</resources>

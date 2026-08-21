@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/page_common_padding_lr"
+        android:paddingTop="@dimen/page_common_padding_t"
+        android:paddingRight="@dimen/page_common_padding_lr"
+        android:paddingBottom="@dimen/page_common_padding_b">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/edit_year"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:inputType="datetime" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_year" />
+
+            <EditText
+                android:id="@+id/edit_month"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:inputType="datetime" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_month" />
+
+            <EditText
+                android:id="@+id/edit_day"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:inputType="datetime" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_day" />
+        </LinearLayout>
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_set_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_set_time"
+            app:titleText="@string/btn_text_title_set_time" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_get_time"
+            app:titleText="@string/btn_text_title_get_time" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_set_timezone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_set_time_zone"
+            app:titleText="@string/btn_text_title_set_time_zone" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_get_timezone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_get_time_zone"
+            app:titleText="@string/btn_text_title_get_time_zone" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_reboot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_reboot"
+            app:titleText="@string/btn_text_title_reboot" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_shutdown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_shut_down"
+            app:titleText="@string/btn_text_title_shut_down" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_pci_reboot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_auto_reboot"
+            app:titleText="@string/btn_text_title_auto_reboot" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_cancel_pci_reboot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_cancel_auto_reboot"
+            app:titleText="@string/btn_text_title_cancel_auto_reboot" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_open_silent_install"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_open_silent_install"
+            app:titleText="@string/btn_text_title_open_silent_install" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_close_silent_install"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_close_silent_install"
+            app:titleText="@string/btn_text_title_close_silent_install" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_open_force_permission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_open_force_permission"
+            app:titleText="@string/btn_text_title_open_force_permission" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_close_force_permission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_close_force_permission"
+            app:titleText="@string/btn_text_title_close_force_permission" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_set_screen_timeout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_set_screen_timeout"
+            app:titleText="@string/btn_text_title_set_screen_timeout" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/btn_sleep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_sleep"
+            app:titleText="@string/btn_text_title_sleep" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchWakeupIcOrNfc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/text_tap_or_insert_card_wakeup"
+            android:textColor="@color/black"
+            android:textSize="17sp" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_wakeup_screen_tap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/text_screen_tap_wakeup"
+            android:textColor="@color/black"
+            android:textSize="17sp" />
+    </LinearLayout>
+</ScrollView>

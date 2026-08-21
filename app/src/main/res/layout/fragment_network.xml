@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed"
+    android:paddingLeft="@dimen/page_common_padding_lr"
+    android:paddingTop="@dimen/page_common_padding_t"
+    android:paddingRight="@dimen/page_common_padding_lr"
+    android:paddingBottom="@dimen/page_common_padding_b">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/addApn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_add_apn"
+            app:titleText="@string/btn_text_title_add_apn" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/addApn2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_add_apn2"
+            app:titleText="@string/btn_text_title_add_apn2" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/enableApn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_enable_apn"
+            app:titleText="@string/btn_text_title_enable_apn" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/enableApn2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_enable_apn2"
+            app:titleText="@string/btn_text_title_enable_apn2" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/disableApn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_disable_apn"
+            app:titleText="@string/btn_text_title_disable_apn" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed"
+    android:paddingLeft="@dimen/page_common_padding_lr"
+    android:paddingTop="@dimen/page_common_padding_t"
+    android:paddingRight="@dimen/page_common_padding_lr"
+    android:paddingBottom="@dimen/page_common_padding_b">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/updateCustomRes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_update_customres"
+            app:titleText="@string/btn_text_title_update_customres" />
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/updateCustomResWithCallback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_update_customres_with_callback"
+            app:titleText="@string/btn_text_title_update_customres_with_callback"/>
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/installApp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_install_app"
+            app:titleText="@string/btn_text_title_install_app" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/installAppWithCallback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_install_app_with_callback"
+            app:titleText="@string/btn_text_title_install_app_with_callback" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/unInstallApp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_uninstall_app"
+            app:titleText="@string/btn_text_title_uninstall_app" />
+
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/updateOTA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_update_ota"
+            app:titleText="@string/btn_text_title_update_ota" />
+        <com.terminalmanager.sdk.demo.base.TwoLinePreference
+            android:id="@+id/updateOTAWithCallback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:summaryText="@string/btn_text_title_update_ota_with_callback"
+            app:titleText="@string/btn_text_title_update_ota_with_callback" />
+    </LinearLayout>
+</ScrollView>

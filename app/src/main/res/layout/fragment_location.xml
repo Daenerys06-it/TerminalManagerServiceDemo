@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_f5ed"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/page_common_padding_lr"
+    android:paddingTop="@dimen/page_common_padding_t"
+    android:paddingRight="@dimen/page_common_padding_lr"
+    android:paddingBottom="@dimen/page_common_padding_b">
+
+    <com.terminalmanager.sdk.demo.base.TwoLinePreference
+        android:id="@+id/btn_api_test"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:summaryText="@string/text_interface_test"
+        app:titleText="@string/text_interface_test" />
+
+    <com.terminalmanager.sdk.demo.base.TwoLinePreference
+        android:id="@+id/btn_loc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:summaryText="@string/text_location_demo"
+        app:titleText="@string/text_location_demo" />
+
+    <com.terminalmanager.sdk.demo.base.TwoLinePreference
+        android:id="@+id/btn_geo_fence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:summaryText="@string/text_fence_demo"
+        app:titleText="@string/text_fence_demo" />
+</LinearLayout>

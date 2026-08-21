@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/fragmentMain">
+    <fragment
+        android:id="@+id/fragmentCertification"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentCertification"
+        android:label="FragmentCertification" />
+    <fragment
+        android:id="@+id/fragmentMain"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentMain"
+        android:label="FragmentMain">
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentCertification"
+            app:destination="@id/fragmentCertification" />
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentResource"
+            app:destination="@id/fragmentResource" />
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentNetwork"
+            app:destination="@id/fragmentNetwork" />
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentLocation"
+            app:destination="@id/fragmentLocation" />
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentDeviceInfo"
+            app:destination="@id/fragmentDeviceInfo" />
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentDevice"
+            app:destination="@id/fragmentDevice" />
+        <action
+            android:id="@+id/action_fragmentMain_to_fragmentPerceptionInfo"
+            app:destination="@id/fragmentPerceptionInfo" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentDevice"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentDevice"
+        android:label="FragmentDevice" />
+    <fragment
+        android:id="@+id/fragmentPerceptionInfo"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentPerceptionInfo"
+        android:label="FragmentPerceptionInfo" />
+    <fragment
+        android:id="@+id/fragmentDeviceInfo"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentDeviceInfo"
+        android:label="FragmentDeviceInfo" />
+    <fragment
+        android:id="@+id/fragmentLocation"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentLocation"
+        android:label="FragmentLocation" />
+    <fragment
+        android:id="@+id/fragmentNetwork"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentNetwork"
+        android:label="FragmentNetwork" />
+    <fragment
+        android:id="@+id/fragmentResource"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentResource"
+        android:label="FragmentResource" >
+        <action
+            android:id="@+id/action_fragmentResource_to_fragmentUninstall"
+            app:destination="@id/fragmentUninstall" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentUninstall"
+        android:name="com.terminalmanager.sdk.demo.ui.fragment.FragmentUninstall"
+        android:label="FragmentUninstall" />
+</navigation>

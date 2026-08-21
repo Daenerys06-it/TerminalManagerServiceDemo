@@ -1,0 +1,225 @@
+<resources>
+    <string name="app_name">TerminalManagerServiceDemo</string>
+
+    <string name="warter_mark">Kozen开发工具包 (%s)</string>
+
+    <string name="title_certification">证书管理</string>
+    <string name="title_certification_sub">证书管理类使用示例</string>
+    <string name="title_device">设备管理</string>
+    <string name="title_device_sub">设备管理类使用示例</string>
+    <string name="title_deviceinfo">设备信息管理</string>
+    <string name="title_deviceinfo_sub">设备信息管理类使用示例</string>
+    <string name="title_location">定位</string>
+    <string name="title_location_sub">定位类使用示例</string>
+    <string name="title_network">网络管理</string>
+    <string name="title_network_sub">网络管理类使用示例</string>
+    <string name="title_resource">资源管理</string>
+    <string name="title_resource_sub">资源管理类使用示例</string>
+    <string name="title_perceptioninfo">感知信息</string>
+    <string name="title_perceptioninfo_sub">感知信息类使用示例</string>
+    
+    <!-- Perception Info API Buttons -->
+    <string name="btn_collect_perception_data_summary">获取感知数据（16进制）</string>
+    <string name="btn_get_battery_cycle_count_summary">获取大电池循环次数列表</string>
+    <string name="btn_get_battery_design_capacity_summary">获取大电池出厂设计容量列表</string>
+    <string name="btn_get_battery_current_max_capacity_summary">获取大电池当前最大容量列表</string>
+    <string name="btn_get_battery_health_percent_summary">获取大电池电池健康度列表</string>
+    <string name="btn_get_battery_health_status_summary">获取大电池健康状况列表</string>
+    <string name="btn_get_small_battery_voltage_summary">获取小电池电压列表</string>
+    <string name="btn_get_print_distance_summary">获取打印距离列表</string>
+    <string name="text_perceptioninfo_result_hint">点击上方按钮测试接口</string>
+
+    <string name="btn_text_title_set_time">设置时间</string>
+    <string name="btn_text_title_get_time">获取时间</string>
+    <string name="btn_text_title_set_time_zone">设置时区</string>
+    <string name="btn_text_title_get_time_zone">获取时区</string>
+    <string name="btn_text_title_auto_reboot">定时重启</string>
+    <string name="btn_text_title_cancel_auto_reboot">取消定时重启</string>
+    <string name="btn_text_title_reboot">重启</string>
+    <string name="btn_text_title_shut_down">关机</string>
+    <string name="btn_text_title_install_app">安装应用</string>
+    <string name="btn_text_title_install_app_with_callback">安装应用（带回调）</string>
+    <string name="btn_text_title_uninstall_app">卸载应用</string>
+    <string name="btn_text_title_update_customres">更新资源包</string>
+    <string name="btn_text_title_update_ota">更新系统或mcu</string>
+    <string name="btn_text_title_add_apn">添加Apn</string>
+    <string name="btn_text_title_add_apn2">添加Apn2</string>
+    <string name="btn_text_title_enable_apn">启用Apn</string>
+    <string name="btn_text_title_enable_apn2">启用Apn2</string>
+    <string name="btn_text_title_disable_apn">禁用Apn</string>
+
+    <string name="battery_saving">低功耗模式</string>
+    <string name="device_sensors">仅设备模式</string>
+    <string name="hight_accuracy">高精度模式</string>
+    <string name="interval">定位周期(ms)</string>
+    <string name="httpTimeout">网络超时(ms)</string>
+    <string name="needAddress">逆地理编码</string>
+    <string name="defaultInteval">5000</string>
+    <string name="defaultHttpTimeout">30000</string>
+    <string name="gpsFirst">GPS优先</string>
+    <string name="beidouFirst">北斗优先</string>
+    <string name="geoLanguage">逆地理语言:</string>
+    <string name="signalFirst">信号选择:</string>
+    <string name="startLocation">开始定位</string>
+    <string name="stopLocation">停止定位</string>
+    <string name="fenceRadius">围栏半径(米)</string>
+    <string name="addFence">添加围栏</string>
+    <string name="removeFence">移除围栏</string>
+    <string name="tv_update_cert">更新app签名证书</string>
+    <string name="tv_del_cert">删除app签名证书</string>
+    <string name="tv_show_cert">获取app签名证书信息</string>
+
+    <string name="text_installed_application_list">已安装应用列表:</string>
+    <string name="btn_text_uninstall">卸载</string>
+
+    <string name="text_location_failed">定位失败</string>
+    <string name="text_enter_fence">进入围栏</string>
+    <string name="text_leave_fence">离开围栏</string>
+    <string name="text_add_fence_success">添加围栏成功</string>
+    <string name="text_add_fence_failed">添加围栏失败</string>
+    <string name="text_fence_result_notification">地理围栏结果通知</string>
+    <string name="text_detail_info">详细信息</string>
+
+    <string name="text_open">打开</string>
+    <string name="text_key_not_exist">key不存在，请输入正确的key</string>
+    <string name="text_use_specified_key_open">使用指定的key打开</string>
+    <string name="text_single_positioning">单次定位</string>
+    <string name="text_register_location_callback">注册定位监听</string>
+    <string name="text_positioning_success">定位成功</string>
+    <string name="text_positioning_type">定位类型</string>
+    <string name="text_longitude">经度</string>
+    <string name="text_latitude">纬度</string>
+    <string name="text_accuracy">精度</string>
+    <string name="text_provider">提供者</string>
+    <string name="text_speed">速度</string>
+    <string name="text_meter_second">米/秒</string>
+    <string name="text_millisecond">毫秒</string>
+    <string name="text_available_satellite">当前可用卫星数量, 仅在卫星定位时有效</string>
+    <string name="text_country">国家</string>
+    <string name="text_province">省</string>
+    <string name="text_city">城市</string>
+    <string name="text_city_code">城市编码</string>
+    <string name="text_district">区</string>
+    <string name="text_ad_code">区域码</string>
+    <string name="text_address">地址</string>
+    <string name="text_is_wifi_enable">wifi开关是否打开</string>
+    <string name="text_gps_status">gps状态信息</string>
+    <string name="text_network_type">网络连接类型</string>
+    <string name="text_network_positioning">网络定位时的网络耗时</string>
+    <string name="text_trust_level">定位结果的可信度</string>
+    <string name="text_gps_accuracy_status">卫星信号强度，仅在卫星定位时有效</string>
+    <string name="text_amap_error_code">高德错误码</string>
+    <string name="text_device_manager_error_code">设备管理SDK错误码</string>
+    <string name="text_error_detail">错误详情</string>
+    <string name="text_remove_location_listener">解除定位监听</string>
+    <string name="text_register_fence_result_listener">注册围栏创建结果监听</string>
+    <string name="text_add_fence_notification">添加围栏通知</string>
+    <string name="text_add_fence_location_result_failed">创建地理围栏位置监听结果广播失败</string>
+    <string name="text_config_location_parameter">配置定位参数：</string>
+    <string name="text_set_location_parameter">设置定位参数</string>
+    <string name="text_config_fence_parameter">配置地理围栏参数：</string>
+
+    <string name="text_disable_apk">禁用apk</string>
+    <string name="text_remove_disable_apk">解禁apk</string>
+    <string name="text_apk_disable_state">apk禁用状态</string>
+    <string name="text_disable">禁用</string>
+    <string name="text_not_disable">没有禁用</string>
+    <string name="text_disable_app_list">禁用apk列表</string>
+    <string name="text_destory">销毁</string>
+    <string name="text_device_manager_not_init">设备管理服务未连接，请先初始化设备管理服务</string>
+    <string name="text_parameter_invalid">参数不合法</string>
+    <string name="text_location_not_open">定位模块未打开，未初始化</string>
+    <string name="text_location_processing_tips">正在定位中。如果正在定位中，禁止重复定位。需要先停止定位再重新开启定位。</string>
+
+    <string name="text_unknown_error">未知错误</string>
+    <string name="text_missing_location_permission">缺失定位权限</string>
+
+    <string name="text_sure">确定</string>
+    <string name="text_cancel">取消</string>
+
+    <string name="text_upgrade_success">升级成功</string>
+    <string name="text_upgrade_failed">升级失败</string>
+
+    <string name="text_file_select_tips">请选择 .zip 或 .bin 文件</string>
+    <string name="text_clear_data">清空数据</string>
+    <string name="text_notification_broadcast_action">通知广播的Action</string>
+    <string name="text_apk_package_name">APK 包名：</string>
+    <string name="text_apk_package">apk包名</string>
+    <string name="text_state">状态</string>
+    <string name="text_get_disable_apk_list">获取禁用列表</string>
+    <string name="text_interface_test">接口测试</string>
+    <string name="text_location_demo">定位使用Demo</string>
+    <string name="text_fence_demo">地理围栏使用Demo</string>
+    <string name="text_main_point_select">中心点选择：</string>
+    <string name="text_custom">自定义</string>
+    <string name="text_us">美国(500,xctest)</string>
+    <string name="text_main_point_longitude">中心点经度</string>
+    <string name="text_main_point_latitude">中心点纬度</string>
+    <string name="text_custom_id">自定义ID</string>
+    <string name="text_default">默认</string>
+    <string name="text_chinese">中文</string>
+    <string name="text_english">英文</string>
+    <string name="txt_select_loc_type">定位方式：</string>
+    <string name="txt_loc_def">默认（百度）</string>
+    <string name="txt_loc_gaode">高德</string>
+    <string name="txt_loc_baidu">百度</string>
+
+    <string name="text_year">年</string>
+    <string name="text_month">月</string>
+    <string name="text_day">日</string>
+    <string name="text_select_timezone">选择时区</string>
+    <string name="text_please_select_timezone">请选择一个时区</string>
+
+    <string name="text_add_apn_succ">添加APN成功！</string>
+    <string name="text_add_apn_fail">添加APN失败！</string>
+    <string name="text_enable_apn_succ">启用APN成功！</string>
+    <string name="text_enable_apn_fail">启用APN失败！</string>
+    <string name="text_disable_apn_succ">禁用APN成功！</string>
+    <string name="text_disable_apn_fail">禁用APN失败！</string>
+    
+    <!-- Permission Management -->
+    <string name="text_permissions_granted">权限已授予</string>
+    <string name="text_permissions_denied">以下权限被拒绝，功能可能无法正常使用：%s</string>
+    <string name="text_super_permission_certification">认证权限</string>
+    <string name="text_super_permission_device">设备控制权限</string>
+    <string name="text_super_permission_deviceinfo">设备信息权限</string>
+    <string name="text_super_permission_location">位置权限</string>
+    <string name="text_super_permission_network">网络权限</string>
+    <string name="text_super_permission_resource">资源管理权限</string>
+
+
+    <string name="btn_text_title_open_silent_install">开启应用静默安装</string>
+    <string name="btn_text_title_close_silent_install">关闭应用静默安装</string>
+    <string name="btn_text_title_open_force_permission">开启强制权限申请</string>
+    <string name="btn_text_title_close_force_permission">关闭强制权限申请</string>
+    <string name="btn_text_title_update_customres_with_callback">更新资源包（带回调）</string>
+    <string name="btn_text_title_update_ota_with_callback">更新系统或mcu（带回调）</string>
+
+    <string name="btn_text_title_set_screen_timeout">设置屏幕超时</string>
+    <string name="text_select_screen_timeout">选择屏幕超时</string>
+    <string name="text_please_select_screen_timeout">请选择屏幕超时</string>
+
+    <string name="btn_text_title_sleep">息屏</string>
+
+    <string name="text_nfc_wakeup">NFC贴卡唤醒</string>
+    <string name="text_ic_wakeup">IC插卡唤醒</string>
+    <string name="text_tap_or_insert_card_wakeup">贴卡或插卡唤醒</string>
+    <string name="text_screen_tap_wakeup">双击屏幕唤醒</string>
+
+    <string name="ota_notify_channel_name">系统/MCU 升级</string>
+    <string name="ota_notify_channel_desc">系统/MCU 升级通知</string>
+    <string name="ota_notify_title_progress">系统升级中</string>
+    <string name="ota_notify_title_result">系统升级完成</string>
+    <string name="demo_perm_post_notifications">发送通知</string>
+    <string name="demo_perm_read_phone_state">读取电话状态</string>
+    <string name="demo_perm_read_external_storage">读取外部存储</string>
+    <string name="demo_notification_permission_hint">通知未开启或未授权，OTA 进度可能无法在通知栏显示。请在系统设置中允许通知，或在应用启动时授予通知权限。</string>
+    <string name="demo_ota_start_failed">OTA 启动失败（错误码：%d）</string>
+    <string name="demo_ota_mcu_success">升级成功</string>
+    <string name="demo_ota_system_success_with_reboot">系统更新成功！请重启设备后生效。</string>
+    <string name="demo_ota_mcu_foreground_title">MCU 升级中</string>
+    <string name="demo_ota_mcu_foreground_text">正在升级，请稍候…</string>
+    <string name="demo_ota_toast_system_started">系统 OTA 已开始，进度请查看通知栏。</string>
+    <string name="demo_ota_toast_mcu_started">MCU 升级已开始，请查看通知栏。</string>
+
+</resources>
